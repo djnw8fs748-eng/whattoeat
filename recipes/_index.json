@@ -154,5 +154,10 @@
   { "title": "Lemon Garlic Butter Chicken Pasta", "category": "Pasta", "time": 20, "file": "pasta.json" },
   { "title": "BBQ Chicken Rice Bowl with Sweetcorn Salsa", "category": "Rice Bowl", "time": 25, "file": "rice-bowl.json" },
   { "title": "Creamy Tomato Basil Soup", "category": "Soup", "time": 25, "file": "soup.json" },
-  { "title": "Super Quick Chorizo & Tomato Spaghetti", "category": "Pasta", "time": 15, "file": "pasta.json" }
+  { "title": "Super Quick Chorizo & Tomato Spaghetti", "category": "Pasta", "time": 15, "file": "pasta.json" },
+  { "title": "Shakshuka with Crusty Bread", "category": "Breakfast-for-Dinner", "time": 25, "file": "breakfast-for-dinner.json" },
+  { "title": "Sweetcorn Fritters with Bacon & Fried Eggs", "category": "Breakfast-for-Dinner", "time": 25, "file": "breakfast-for-dinner.json" },
+  { "title": "Warm Halloumi & Couscous Salad", "category": "Salad", "time": 15, "file": "salad.json" },
+  { "title": "Teriyaki Tofu & Pak Choi Udon", "category": "Noodles", "time": 20, "file": "noodles.json" },
+  { "title": "Fish Finger Wraps with Tartare Sauce", "category": "Wrap", "time": 20, "file": "wrap.json" }
 ]

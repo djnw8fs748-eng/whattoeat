@@ -118,5 +118,142 @@
       "Sprinkle the cheese over one half, fold the omelette over, and slide onto a plate."
     ],
     "servings": 2
+  },
+  {
+    "title": "Shakshuka with Crusty Bread",
+    "category": "Breakfast-for-Dinner",
+    "time": 25,
+    "teaser": "Eggs gently poached in a smoky spiced tomato and pepper sauce, with bread for dunking.",
+    "ingredients": [
+      {
+        "qty": 1,
+        "unit": null,
+        "item": "onion, diced"
+      },
+      {
+        "qty": 1,
+        "unit": null,
+        "item": "red pepper, sliced"
+      },
+      {
+        "qty": 2,
+        "unit": "cloves",
+        "item": "garlic, minced"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "tin chopped tomatoes"
+      },
+      {
+        "qty": 4,
+        "unit": null,
+        "item": "eggs"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "Handful fresh coriander or parsley, chopped"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "Crusty bread, to serve"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "Salt and pepper"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a large frying pan over a medium heat and cook the onion and pepper for 5-6 minutes until softened.",
+      "Stir in the garlic, cumin, and paprika and cook for 1 minute until fragrant.",
+      "Pour in the chopped tomatoes, season, and simmer for 8-10 minutes until thickened.",
+      "Make four small wells in the sauce and crack an egg into each. Cover and cook for 5-6 minutes until the whites are set but the yolks are still runny.",
+      "Scatter over the herbs and serve straight from the pan with crusty bread."
+    ],
+    "servings": 2
+  },
+  {
+    "title": "Sweetcorn Fritters with Bacon & Fried Eggs",
+    "category": "Breakfast-for-Dinner",
+    "time": 25,
+    "teaser": "Crispy golden sweetcorn fritters stacked with smoky bacon and a runny egg.",
+    "ingredients": [
+      {
+        "qty": 200,
+        "unit": "g",
+        "item": "tinned sweetcorn, drained"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "item": "plain flour"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "item": "baking powder"
+      },
+      {
+        "qty": 3,
+        "unit": null,
+        "item": "eggs (1 for the batter, 2 for frying)"
+      },
+      {
+        "qty": 60,
+        "unit": "ml",
+        "item": "milk"
+      },
+      {
+        "qty": 2,
+        "unit": null,
+        "item": "spring onions, sliced"
+      },
+      {
+        "qty": 4,
+        "unit": "rashers",
+        "item": "smoked streaky bacon"
+      },
+      {
+        "qty": 2,
+        "unit": "tbsp",
+        "item": "vegetable oil"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "Sweet chilli sauce, to serve"
+      },
+      {
+        "qty": null,
+        "unit": null,
+        "item": "Salt and pepper"
+      }
+    ],
+    "steps": [
+      "Whisk the flour, baking powder, 1 egg, and milk into a thick batter, then stir in the sweetcorn and spring onions and season.",
+      "Fry the bacon in a large frying pan until crisp, then set aside and keep warm.",
+      "Add the oil to the pan and drop in heaped tablespoons of batter, flattening slightly. Fry for 2-3 minutes per side until golden; you should get about 6 fritters.",
+      "Fry the remaining 2 eggs in the same pan.",
+      "Stack the fritters with the bacon and top each plate with a fried egg and a drizzle of sweet chilli sauce."
+    ],
+    "servings": 2
   }
 ]

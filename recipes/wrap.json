@@ -216,5 +216,29 @@
       "Top with soured cream, roll up tightly, and slice in half to serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Fish Finger Wraps with Tartare Sauce",
+    "category": "Wrap",
+    "time": 20,
+    "teaser": "A grown-up twist on a childhood favourite, with crunchy fish fingers and a zingy tartare sauce.",
+    "ingredients": [
+      { "qty": 8, "unit": null, "item": "fish fingers" },
+      { "qty": 2, "unit": "large", "item": "tortilla wraps" },
+      { "qty": 3, "unit": "tbsp", "item": "mayonnaise" },
+      { "qty": 1, "unit": "tbsp", "item": "capers, chopped" },
+      { "qty": 2, "unit": null, "item": "gherkins, finely chopped" },
+      { "qty": null, "unit": null, "item": "Squeeze of lemon juice" },
+      { "qty": null, "unit": null, "item": "Handful lettuce, shredded" },
+      { "qty": 1, "unit": null, "item": "tomato, sliced" }
+    ],
+    "steps": [
+      "Cook the fish fingers according to the packet instructions until golden and crisp.",
+      "Meanwhile, mix the mayonnaise, capers, gherkins, and lemon juice to make a quick tartare sauce.",
+      "Warm the tortillas briefly in a dry pan.",
+      "Spread the tartare sauce over the wraps, then add the lettuce, tomato, and fish fingers.",
+      "Roll up tightly, slice in half, and serve."
+    ],
+    "servings": 2
   }
 ]

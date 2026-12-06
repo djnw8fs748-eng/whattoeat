@@ -222,5 +222,31 @@
       "Drizzle with the sesame oil and top with spring onions."
     ],
     "servings": 2
+  },
+  {
+    "title": "Teriyaki Tofu & Pak Choi Udon",
+    "category": "Noodles",
+    "time": 20,
+    "teaser": "Crispy tofu and silky pak choi tossed with thick udon in a quick teriyaki glaze.",
+    "ingredients": [
+      { "qty": 280, "unit": "g", "item": "firm tofu, pressed and cubed" },
+      { "qty": 2, "unit": "tbsp", "item": "cornflour" },
+      { "qty": 300, "unit": "g", "item": "straight-to-wok udon noodles" },
+      { "qty": 2, "unit": "heads", "item": "pak choi, quartered" },
+      { "qty": 3, "unit": "tbsp", "item": "soy sauce" },
+      { "qty": 2, "unit": "tbsp", "item": "mirin" },
+      { "qty": 1, "unit": "tbsp", "item": "honey" },
+      { "qty": 1, "unit": "tsp", "item": "fresh ginger, grated" },
+      { "qty": 2, "unit": "tbsp", "item": "vegetable oil" },
+      { "qty": null, "unit": null, "item": "Sesame seeds and sliced spring onion, to serve" }
+    ],
+    "steps": [
+      "Toss the tofu in the cornflour. Heat the oil in a wok or large frying pan and fry the tofu for 6-8 minutes, turning, until crisp all over.",
+      "Mix the soy sauce, mirin, honey, and ginger together in a small bowl.",
+      "Add the pak choi to the pan and stir-fry for 2 minutes until just wilted.",
+      "Add the udon noodles and the sauce and toss for 2-3 minutes until the noodles are hot and glossy.",
+      "Serve topped with sesame seeds and spring onion."
+    ],
+    "servings": 2
   }
 ]

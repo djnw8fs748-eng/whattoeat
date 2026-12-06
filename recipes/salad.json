@@ -151,5 +151,31 @@
       "Serve immediately."
     ],
     "servings": 2
+  },
+  {
+    "title": "Warm Halloumi & Couscous Salad",
+    "category": "Salad",
+    "time": 15,
+    "teaser": "Fluffy lemony couscous with griddled halloumi, cucumber, and pomegranate.",
+    "ingredients": [
+      { "qty": 150, "unit": "g", "item": "couscous" },
+      { "qty": 200, "unit": "ml", "item": "hot vegetable stock" },
+      { "qty": 225, "unit": "g", "item": "halloumi, sliced" },
+      { "qty": 1, "unit": null, "item": "cucumber, diced" },
+      { "qty": 1, "unit": null, "item": "red pepper, diced" },
+      { "qty": 80, "unit": "g", "item": "pomegranate seeds" },
+      { "qty": null, "unit": null, "item": "Handful fresh mint, chopped" },
+      { "qty": 1, "unit": null, "item": "lemon, juiced" },
+      { "qty": 2, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Put the couscous in a bowl, pour over the hot stock, cover, and leave for 5 minutes. Fluff up with a fork.",
+      "Stir the lemon juice, 1 tbsp olive oil, salt, and pepper through the couscous.",
+      "Heat the remaining oil in a frying pan and fry the halloumi for 1-2 minutes per side until golden.",
+      "Toss the cucumber, red pepper, and mint through the couscous.",
+      "Top with the warm halloumi and scatter over the pomegranate seeds to serve."
+    ],
+    "servings": 2
   }
 ]
