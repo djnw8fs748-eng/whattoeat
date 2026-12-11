@@ -193,5 +193,29 @@
       "Bake for 20-25 minutes until the filo is golden and crisp."
     ],
     "servings": 2
+  },
+  {
+    "title": "Sausage & Tomato Gnocchi Bake",
+    "category": "Bake",
+    "time": 30,
+    "teaser": "Crispy-topped gnocchi baked with sausage and a rich tomato sauce.",
+    "ingredients": [
+      { "qty": 500, "unit": "g", "item": "gnocchi" },
+      { "qty": 4, "unit": null, "item": "pork sausages, skins removed" },
+      { "qty": 1, "unit": null, "item": "onion, diced" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 400, "unit": "g", "item": "chopped tomatoes" },
+      { "qty": 1, "unit": "tsp", "item": "dried basil" },
+      { "qty": 125, "unit": "g", "item": "mozzarella, torn" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" }
+    ],
+    "steps": [
+      "Preheat the oven to 200°C (180°C fan).",
+      "Heat the oil in an ovenproof pan and fry the sausage meat, breaking it up, for 5 minutes until browned.",
+      "Add the onion and garlic and cook for 3 minutes, then stir in the tomatoes and basil and simmer for 5 minutes.",
+      "Stir the gnocchi into the sauce, then scatter the mozzarella over the top.",
+      "Bake for 15 minutes until the cheese is bubbling and golden."
+    ],
+    "servings": 2
   }
 ]

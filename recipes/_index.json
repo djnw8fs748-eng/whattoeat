@@ -159,5 +159,10 @@
   { "title": "Sweetcorn Fritters with Bacon & Fried Eggs", "category": "Breakfast-for-Dinner", "time": 25, "file": "breakfast-for-dinner.json" },
   { "title": "Warm Halloumi & Couscous Salad", "category": "Salad", "time": 15, "file": "salad.json" },
   { "title": "Teriyaki Tofu & Pak Choi Udon", "category": "Noodles", "time": 20, "file": "noodles.json" },
-  { "title": "Fish Finger Wraps with Tartare Sauce", "category": "Wrap", "time": 20, "file": "wrap.json" }
+  { "title": "Fish Finger Wraps with Tartare Sauce", "category": "Wrap", "time": 20, "file": "wrap.json" },
+  { "title": "Creamy Chicken & Mustard Casserole", "category": "Casserole", "time": 35, "file": "casserole.json" },
+  { "title": "Ham & Cheese Breakfast Burritos", "category": "Breakfast-for-Dinner", "time": 15, "file": "breakfast-for-dinner.json" },
+  { "title": "Sausage & Tomato Gnocchi Bake", "category": "Bake", "time": 30, "file": "bake.json" },
+  { "title": "Sesame Chicken Slaw Salad", "category": "Salad", "time": 20, "file": "salad.json" },
+  { "title": "Pork & Apple Burgers", "category": "Other", "time": 25, "file": "other.json" }
 ]

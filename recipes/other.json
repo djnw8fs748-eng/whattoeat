@@ -43,5 +43,30 @@
       "Top with the baked beans, cheddar, soured cream, and spring onion, and finish with black pepper."
     ],
     "servings": 2
+  },
+  {
+    "title": "Pork & Apple Burgers",
+    "category": "Other",
+    "time": 25,
+    "teaser": "Juicy homemade pork burgers with grated apple and sage, ready in under half an hour.",
+    "ingredients": [
+      { "qty": 400, "unit": "g", "item": "pork mince" },
+      { "qty": 1, "unit": null, "item": "apple, peeled and grated" },
+      { "qty": 1, "unit": null, "item": "small onion, finely grated" },
+      { "qty": 1, "unit": "tsp", "item": "dried sage" },
+      { "qty": 2, "unit": null, "item": "burger buns" },
+      { "qty": null, "unit": null, "item": "Handful lettuce leaves" },
+      { "qty": 2, "unit": "tbsp", "item": "mayonnaise" },
+      { "qty": 1, "unit": "tbsp", "item": "vegetable oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Squeeze excess moisture from the grated apple and onion.",
+      "Mix the pork mince, apple, onion and sage with salt and pepper, then shape into 2 large patties.",
+      "Heat the oil in a frying pan over a medium heat and cook the burgers for 5-6 minutes each side until cooked through.",
+      "Toast the buns lightly.",
+      "Spread the buns with mayonnaise, add lettuce and a burger, and serve."
+    ],
+    "servings": 2
   }
 ]

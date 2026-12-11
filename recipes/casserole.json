@@ -133,5 +133,31 @@
       "Season to taste and serve with crusty bread."
     ],
     "servings": 2
+  },
+  {
+    "title": "Creamy Chicken & Mustard Casserole",
+    "category": "Casserole",
+    "time": 35,
+    "teaser": "Tender chicken and bacon in a creamy wholegrain mustard sauce, all in one pot.",
+    "ingredients": [
+      { "qty": 4, "unit": null, "item": "chicken thighs, boneless and skinless, diced" },
+      { "qty": 4, "unit": "rashers", "item": "smoked bacon, chopped" },
+      { "qty": 1, "unit": null, "item": "onion, diced" },
+      { "qty": 2, "unit": null, "item": "carrots, sliced" },
+      { "qty": 1, "unit": "tbsp", "item": "plain flour" },
+      { "qty": 250, "unit": "ml", "item": "chicken stock" },
+      { "qty": 1, "unit": "tbsp", "item": "wholegrain mustard" },
+      { "qty": 3, "unit": "tbsp", "item": "crème fraîche" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Heat the oil in a casserole pan and brown the chicken and bacon for 5 minutes.",
+      "Add the onion and carrots and cook for another 5 minutes until softened.",
+      "Stir in the flour, then gradually pour in the stock, stirring until smooth.",
+      "Cover and simmer for 20 minutes until the chicken is cooked through and the carrots are tender.",
+      "Stir in the mustard and crème fraîche, season, and serve with mash or crusty bread."
+    ],
+    "servings": 2
   }
 ]

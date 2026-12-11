@@ -177,5 +177,31 @@
       "Top with the warm halloumi and scatter over the pomegranate seeds to serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Sesame Chicken Slaw Salad",
+    "category": "Salad",
+    "time": 20,
+    "teaser": "Crunchy cabbage and carrot slaw with sliced chicken and a sweet sesame-soy dressing.",
+    "ingredients": [
+      { "qty": 2, "unit": null, "item": "chicken breasts" },
+      { "qty": 200, "unit": "g", "item": "red cabbage, finely shredded" },
+      { "qty": 2, "unit": null, "item": "carrots, grated" },
+      { "qty": 3, "unit": null, "item": "spring onions, sliced" },
+      { "qty": 2, "unit": "tbsp", "item": "soy sauce" },
+      { "qty": 1, "unit": "tbsp", "item": "sesame oil" },
+      { "qty": 1, "unit": "tbsp", "item": "rice vinegar" },
+      { "qty": 1, "unit": "tsp", "item": "honey" },
+      { "qty": 1, "unit": "tbsp", "item": "sesame seeds" },
+      { "qty": 1, "unit": "tbsp", "item": "vegetable oil" }
+    ],
+    "steps": [
+      "Heat the vegetable oil in a frying pan and cook the chicken for 6-7 minutes each side until cooked through, then rest and slice.",
+      "Toss the cabbage, carrots and spring onions together in a large bowl.",
+      "Whisk the soy sauce, sesame oil, rice vinegar and honey to make the dressing.",
+      "Pour the dressing over the slaw and toss well.",
+      "Top with the sliced chicken and scatter over the sesame seeds to serve."
+    ],
+    "servings": 2
   }
 ]

@@ -255,5 +255,29 @@
       "Stack the fritters with the bacon and top each plate with a fried egg and a drizzle of sweet chilli sauce."
     ],
     "servings": 2
+  },
+  {
+    "title": "Ham & Cheese Breakfast Burritos",
+    "category": "Breakfast-for-Dinner",
+    "time": 15,
+    "teaser": "Soft scrambled eggs, ham and melty cheese rolled up in warm tortillas.",
+    "ingredients": [
+      { "qty": 4, "unit": null, "item": "eggs" },
+      { "qty": 2, "unit": null, "item": "large flour tortillas" },
+      { "qty": 100, "unit": "g", "item": "cooked ham, chopped" },
+      { "qty": 50, "unit": "g", "item": "cheddar, grated" },
+      { "qty": 2, "unit": null, "item": "spring onions, sliced" },
+      { "qty": 2, "unit": "tbsp", "item": "tomato salsa" },
+      { "qty": 1, "unit": "tbsp", "item": "butter" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Beat the eggs with a pinch of salt and pepper.",
+      "Melt the butter in a frying pan over a medium-low heat, add the ham and spring onions and warm through for 1 minute.",
+      "Pour in the eggs and stir gently until softly scrambled.",
+      "Warm the tortillas in a dry pan or the microwave.",
+      "Divide the eggs between the tortillas, top with cheddar and salsa, roll up tightly and serve."
+    ],
+    "servings": 2
   }
 ]
