@@ -203,5 +203,28 @@
       "Top with the sliced chicken and scatter over the sesame seeds to serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Steak & Rocket Salad with Balsamic",
+    "category": "Salad",
+    "time": 20,
+    "teaser": "Seared steak sliced over peppery rocket with parmesan shavings and a sweet balsamic dressing.",
+    "ingredients": [
+      { "qty": 2, "unit": null, "item": "sirloin steaks" },
+      { "qty": 80, "unit": "g", "item": "rocket" },
+      { "qty": 150, "unit": "g", "item": "cherry tomatoes, halved" },
+      { "qty": 30, "unit": "g", "item": "parmesan, shaved" },
+      { "qty": 2, "unit": "tbsp", "item": "balsamic vinegar" },
+      { "qty": 3, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Take the steaks out of the fridge 10 minutes before cooking, rub with 1 tbsp of the oil and season well.",
+      "Heat a frying pan until very hot and cook the steaks for 2-3 minutes each side for medium-rare, then rest for 5 minutes.",
+      "Whisk the remaining oil with the balsamic vinegar and a pinch of salt.",
+      "Toss the rocket and tomatoes with the dressing and divide between plates.",
+      "Slice the steak thinly, lay over the salad and top with the parmesan."
+    ],
+    "servings": 2
   }
 ]

@@ -164,5 +164,10 @@
   { "title": "Ham & Cheese Breakfast Burritos", "category": "Breakfast-for-Dinner", "time": 15, "file": "breakfast-for-dinner.json" },
   { "title": "Sausage & Tomato Gnocchi Bake", "category": "Bake", "time": 30, "file": "bake.json" },
   { "title": "Sesame Chicken Slaw Salad", "category": "Salad", "time": 20, "file": "salad.json" },
-  { "title": "Pork & Apple Burgers", "category": "Other", "time": 25, "file": "other.json" }
+  { "title": "Pork & Apple Burgers", "category": "Other", "time": 25, "file": "other.json" },
+  { "title": "Crispy Chicken Schnitzel with Lemon Slaw", "category": "Other", "time": 30, "file": "other.json" },
+  { "title": "Tuna Melt Toasties", "category": "Wrap", "time": 15, "file": "wrap.json" },
+  { "title": "Chicken & White Bean Cassoulet", "category": "Casserole", "time": 40, "file": "casserole.json" },
+  { "title": "Smoked Salmon & Scrambled Eggs on Bagels", "category": "Breakfast-for-Dinner", "time": 10, "file": "breakfast-for-dinner.json" },
+  { "title": "Steak & Rocket Salad with Balsamic", "category": "Salad", "time": 20, "file": "salad.json" }
 ]

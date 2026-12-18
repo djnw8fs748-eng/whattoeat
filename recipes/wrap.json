@@ -240,5 +240,29 @@
       "Roll up tightly, slice in half, and serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Tuna Melt Toasties",
+    "category": "Wrap",
+    "time": 15,
+    "teaser": "Cheesy, crispy toasted sandwiches with a quick tuna mayo filling.",
+    "ingredients": [
+      { "qty": 1, "unit": "tin", "item": "(145g) tuna, drained" },
+      { "qty": 2, "unit": "tbsp", "item": "mayonnaise" },
+      { "qty": 2, "unit": null, "item": "spring onions, sliced" },
+      { "qty": 1, "unit": "tsp", "item": "Dijon mustard" },
+      { "qty": 4, "unit": "slices", "item": "bread" },
+      { "qty": 60, "unit": "g", "item": "cheddar, grated" },
+      { "qty": 15, "unit": "g", "item": "butter, softened" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Mix the tuna with the mayonnaise, spring onions and mustard, and season with salt and pepper.",
+      "Butter one side of each slice of bread.",
+      "Place two slices butter-side down, spread with the tuna mix, scatter over the cheddar and top with the remaining bread, butter-side up.",
+      "Cook in a frying pan over a medium heat for 3-4 minutes each side, pressing down gently, until golden and the cheese has melted.",
+      "Cut in half and serve hot."
+    ],
+    "servings": 2
   }
 ]

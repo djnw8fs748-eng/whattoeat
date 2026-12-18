@@ -159,5 +159,32 @@
       "Stir in the mustard and crème fraîche, season, and serve with mash or crusty bread."
     ],
     "servings": 2
+  },
+  {
+    "title": "Chicken & White Bean Cassoulet",
+    "category": "Casserole",
+    "time": 40,
+    "teaser": "A quick, rustic one-pot of chicken, smoky sausage and beans with a crispy crumb topping.",
+    "ingredients": [
+      { "qty": 4, "unit": null, "item": "chicken thighs, boneless and skinless, diced" },
+      { "qty": 100, "unit": "g", "item": "smoked sausage, sliced" },
+      { "qty": 1, "unit": null, "item": "onion, diced" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 1, "unit": "tin", "item": "(400g) cannellini beans, drained" },
+      { "qty": 1, "unit": "tin", "item": "(400g) chopped tomatoes" },
+      { "qty": 1, "unit": "tsp", "item": "dried thyme" },
+      { "qty": 150, "unit": "ml", "item": "chicken stock" },
+      { "qty": 30, "unit": "g", "item": "breadcrumbs" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Heat the oil in an ovenproof pan and brown the chicken and sausage for 5 minutes.",
+      "Add the onion and garlic and cook for 3-4 minutes until softened.",
+      "Stir in the beans, tomatoes, thyme and stock, season, and simmer for 15 minutes until the chicken is cooked through.",
+      "Scatter the breadcrumbs over the top and place under a hot grill for 3-4 minutes until golden.",
+      "Serve with crusty bread or green beans."
+    ],
+    "servings": 2
   }
 ]

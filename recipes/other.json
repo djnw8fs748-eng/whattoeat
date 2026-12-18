@@ -68,5 +68,31 @@
       "Spread the buns with mayonnaise, add lettuce and a burger, and serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Crispy Chicken Schnitzel with Lemon Slaw",
+    "category": "Other",
+    "time": 30,
+    "teaser": "Golden breaded chicken with a crunchy, zingy slaw on the side.",
+    "ingredients": [
+      { "qty": 2, "unit": null, "item": "chicken breasts" },
+      { "qty": 3, "unit": "tbsp", "item": "plain flour" },
+      { "qty": 1, "unit": null, "item": "egg, beaten" },
+      { "qty": 60, "unit": "g", "item": "panko breadcrumbs" },
+      { "qty": 200, "unit": "g", "item": "white cabbage, finely shredded" },
+      { "qty": 1, "unit": null, "item": "carrot, grated" },
+      { "qty": 2, "unit": "tbsp", "item": "mayonnaise" },
+      { "qty": 1, "unit": null, "item": "lemon, juiced" },
+      { "qty": 3, "unit": "tbsp", "item": "vegetable oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Place the chicken between two sheets of baking paper and bash with a rolling pin until about 1cm thick.",
+      "Season the flour with salt and pepper, then dip each breast in flour, then egg, then breadcrumbs.",
+      "Heat the oil in a large frying pan over a medium heat and fry the chicken for 4-5 minutes each side until golden and cooked through.",
+      "Meanwhile, mix the cabbage and carrot with the mayonnaise and half the lemon juice, and season.",
+      "Squeeze the remaining lemon over the schnitzels and serve with the slaw."
+    ],
+    "servings": 2
   }
 ]

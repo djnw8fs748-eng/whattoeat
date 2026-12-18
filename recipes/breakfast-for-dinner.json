@@ -279,5 +279,27 @@
       "Divide the eggs between the tortillas, top with cheddar and salsa, roll up tightly and serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Smoked Salmon & Scrambled Eggs on Bagels",
+    "category": "Breakfast-for-Dinner",
+    "time": 10,
+    "teaser": "Soft, buttery scrambled eggs and smoked salmon piled onto toasted bagels.",
+    "ingredients": [
+      { "qty": 4, "unit": null, "item": "eggs" },
+      { "qty": 2, "unit": "tbsp", "item": "milk" },
+      { "qty": 15, "unit": "g", "item": "butter" },
+      { "qty": 2, "unit": null, "item": "bagels, halved" },
+      { "qty": 100, "unit": "g", "item": "smoked salmon" },
+      { "qty": 1, "unit": "tbsp", "item": "fresh chives, snipped" },
+      { "qty": null, "unit": null, "item": "Salt and black pepper" }
+    ],
+    "steps": [
+      "Whisk the eggs with the milk and a pinch of salt and pepper.",
+      "Toast the bagels.",
+      "Melt the butter in a non-stick pan over a low heat, add the eggs and stir gently for 2-3 minutes until just set.",
+      "Pile the eggs onto the bagels, drape over the smoked salmon and scatter with chives and black pepper."
+    ],
+    "servings": 2
   }
 ]
