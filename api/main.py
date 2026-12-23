@@ -2,7 +2,7 @@ import json
 import os
 import tempfile
 import threading
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Optional
 
@@ -29,9 +29,11 @@ def _read_store() -> dict:
         return {"weeks": {}, "templates": {}, "ratings": {}}
     try:
         store = json.loads(STORE_FILE.read_text())
-    except json.JSONDecodeError:
-        return {"weeks": {}, "templates": {}, "ratings": {}}
+    except ValueError:  # bad JSON or bad text encoding
+        store = None
     if not isinstance(store, dict):
+        # Set the damaged file aside, or the next save would overwrite it for good.
+        os.replace(STORE_FILE, STORE_FILE.with_name(f"store.damaged-{datetime.now():%Y%m%d-%H%M%S-%f}.json"))
         return {"weeks": {}, "templates": {}, "ratings": {}}
     store.setdefault("weeks", {})
     store.setdefault("templates", {})

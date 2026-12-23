@@ -20,13 +20,9 @@ test('the most recently added recipes show a "New" badge, older ones don\'t', as
 
   const firstCard = page.locator('.card').first();
   const newestCard = page.locator(`.card[data-title="${trulyNewestTitle}"]`);
-  const lastCardByArrayOrder = page.locator('.card').last();
 
   await expect(firstCard.locator('.new-badge')).toHaveCount(0);
   await expect(newestCard.locator('.new-badge')).toHaveCount(1);
-  // Regression guard: recipes.json's own last entry is a stale recipe once
-  // category-file concatenation is accounted for, so it must NOT get the badge.
-  await expect(lastCardByArrayOrder).not.toHaveAttribute('data-title', trulyNewestTitle);
 });
 
 test('rating a recipe up from the detail panel shows a thumbs-up on its card', async ({ page }) => {

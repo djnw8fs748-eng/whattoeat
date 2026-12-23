@@ -35,6 +35,16 @@ export default function PlanView(props: Props) {
 
   const templateOptions: Option[] = props.templateNames.map(n => ({ label: n, value: n }));
 
+  const saveTemplate = (name: string) => {
+    if (!props.templateNames.includes(name)) return props.onSaveTemplate(name);
+    setConfirm({
+      title: `Replace "${name}"?`,
+      body: 'A template with this name already exists. Saving will overwrite it.',
+      confirmLabel: 'Replace template',
+      onConfirm: () => props.onSaveTemplate(name),
+    });
+  };
+
   return (
     <div className="plan-tab-inner">
       <div className="view-heading">
@@ -125,7 +135,7 @@ export default function PlanView(props: Props) {
 
       {hasPlan && <ShoppingList plan={plan} recipes={props.recipes} />}
 
-      <TemplateNameModal isOpen={naming} onSave={props.onSaveTemplate} onClose={() => setNaming(false)} />
+      <TemplateNameModal isOpen={naming} onSave={saveTemplate} onClose={() => setNaming(false)} />
       <ConfirmModal request={confirm} onClose={() => setConfirm(null)} />
     </div>
   );

@@ -76,6 +76,8 @@ In Portainer: **Stacks → Add stack**, paste in `docker-compose.yml` from this 
 
 Then visit `http://docker.dom.local:9090` (or wherever you pointed it) to see the page. Add an Nginx Proxy Manager proxy host if you want it on a subdomain like `whattoeat.domlittler.com` instead — point it at the same host and the 9090 port.
 
+**The app has no login**, so anyone who can reach that address can change or delete your plans. If the subdomain is reachable from the internet, add an **Access List** with a username and password to the proxy host in Nginx Proxy Manager.
+
 ## Updating the recipes later
 
 The recipes live in the `recipes/` directory: one JSON file per category (`recipes/pasta.json`, `recipes/curry.json`, etc.) plus `recipes/_index.json`, a flat list of `{title, category, time, file}` entries — one per recipe, in the order they were added (the newest ones get the "New" badge).

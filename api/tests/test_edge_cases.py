@@ -91,3 +91,13 @@ def test_concurrent_writes_all_persist():
     data = client.get("/api/plan").json()
     for day in days:
         assert data[day] == {"recipe": f"Recipe for {day}", "servings": 2}
+
+
+@pytest.mark.parametrize("contents", [b'{"ratings": {"A": "up"}', b"[]", b"\xff\xfe"])
+def test_damaged_store_is_kept_as_a_backup(contents):
+    main_module.STORE_FILE.write_bytes(contents)
+
+    assert client.put("/api/ratings/B", json={"rating": "up"}).json() == {"B": "up"}
+
+    backups = list(main_module.STORE_FILE.parent.glob("store.damaged-*.json"))
+    assert [b.read_bytes() for b in backups] == [contents]
