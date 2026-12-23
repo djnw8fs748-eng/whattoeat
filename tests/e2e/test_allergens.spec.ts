@@ -50,3 +50,22 @@ test('allergen chips catch hidden sources (halloumi, soy sauce)', async ({ page 
   await page.locator('#allergenChips [data-allergen="gluten"]').click();
   await expect(page.locator('.card[data-title="Egg Fried Rice"]')).toHaveCount(0);
 });
+
+test('allergen chips hide the recipes they used to miss, and keep safe ones', async ({ page }) => {
+  const cases = [
+    { allergen: 'gluten', hidden: ['Smoked Salmon & Scrambled Eggs on Bagels', 'One-Pan Lemon Chicken Orzo', 'Spinach & Feta Filo Pie', 'Pork & Apple Burgers'] },
+    { allergen: 'fish', hidden: ['Fish Finger Wraps with Tartare Sauce'] },
+    { allergen: 'sesame', hidden: ['Falafel Wrap with Hummus'] },
+    // Coconut milk and butter beans are not dairy.
+    { allergen: 'dairy', hidden: ['Garlic Butter Pasta with Parmesan'], shown: ['Coconut Chickpea Curry', 'Beef Mince & Butter Bean Stew'] },
+  ];
+  for (const { allergen, hidden, shown = [] } of cases) {
+    const chip = page.locator(`#allergenChips [data-allergen="${allergen}"]`);
+    for (const title of hidden) await expect(page.locator(`.card[data-title="${title}"]`)).toHaveCount(1);
+    await chip.click();
+    await expect(page.locator('#allergenChips .allergen-note')).toBeVisible();
+    for (const title of hidden) await expect(page.locator(`.card[data-title="${title}"]`)).toHaveCount(0);
+    for (const title of shown) await expect(page.locator(`.card[data-title="${title}"]`)).toHaveCount(1);
+    await chip.click();
+  }
+});

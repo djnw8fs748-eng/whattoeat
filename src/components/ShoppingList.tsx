@@ -7,16 +7,31 @@ import CopyIcon from '@atlaskit/icon/core/copy';
 import { buildShoppingList } from '../lib/shopping';
 import type { Plan, Recipe } from '../types';
 
+async function copyText(text: string) {
+  if (navigator.clipboard) return navigator.clipboard.writeText(text);
+  // Browsers only offer navigator.clipboard on https:// or localhost, and this
+  // site usually runs on plain http://, so copy from a temporary text box instead.
+  const focused = document.activeElement as HTMLElement | null;
+  const box = document.createElement('textarea');
+  box.value = text;
+  box.style.position = 'fixed'; // stops the page scrolling to it
+  document.body.append(box);
+  box.select();
+  const ok = document.execCommand('copy');
+  box.remove();
+  focused?.focus();
+  if (!ok) throw new Error('copy failed');
+}
+
 export default function ShoppingList({ plan, recipes }: { plan: Plan; recipes: Recipe[] }) {
   const groups = useMemo(() => buildShoppingList(plan, recipes), [plan, recipes]);
-  const [copied, setCopied] = useState(false);
+  const [copyLabel, setCopyLabel] = useState('Copy list');
 
   const copyList = () => {
     const text = groups.flatMap(g => g.items.map(i => i.label)).join('\n');
-    navigator.clipboard.writeText(text).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    });
+    copyText(text)
+      .then(() => setCopyLabel('Copied!'), () => setCopyLabel("Couldn't copy"))
+      .then(() => setTimeout(() => setCopyLabel('Copy list'), 1800));
   };
 
   return (
@@ -24,7 +39,7 @@ export default function ShoppingList({ plan, recipes }: { plan: Plan; recipes: R
       <div className="shopping-header">
         <Heading size="medium" as="h2">Shopping list</Heading>
         <Button id="copyListBtn" iconBefore={CopyIcon} onClick={copyList}>
-          {copied ? 'Copied!' : 'Copy list'}
+          {copyLabel}
         </Button>
       </div>
       <div id="shoppingGrid">

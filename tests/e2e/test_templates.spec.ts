@@ -78,3 +78,24 @@ test('template names containing "/" are rejected before saving', async ({ page }
   await expect(page.locator('#templateNameError')).toBeVisible();
   await expect(page.locator('#templateSaveConfirm')).toBeDisabled();
 });
+
+test('reusing a template name asks before replacing the old one', async ({ page }) => {
+  await addRecipeToDay(page, 'Garlic Butter Pasta with Parmesan', 'mon');
+  await page.click('[data-testid="planTab"]');
+  let saves = 0;
+  page.on('request', r => { if (r.method() === 'POST' && r.url().endsWith('/api/templates')) saves++; });
+  const save = async () => {
+    await page.click('#saveTemplateBtn');
+    await page.fill('#templateNameInput', 'Usual Week');
+    await page.click('#templateSaveConfirm');
+  };
+
+  const refreshed = page.waitForResponse(r => r.request().method() === 'GET' && r.url().endsWith('/api/templates'));
+  await save();
+  await refreshed;
+  await save();
+  await expect(page.getByText('Replace "Usual Week"?')).toBeVisible();
+  expect(saves).toBe(1);
+  await page.click('#confirmModalOk');
+  await expect.poll(() => saves).toBe(2);
+});

@@ -86,6 +86,32 @@ test('copy list button briefly shows "Copied!" text', async ({ page }) => {
   await expect(page.locator('#copyListBtn')).toHaveText('Copy list', { timeout: 3000 });
 });
 
+test('copy list works on plain http://, where navigator.clipboard is missing', async ({ page }) => {
+  await addRecipeToDay(page, 'Garlic Butter Pasta with Parmesan', 'mon');
+  await page.click('[data-testid="planTab"]');
+  await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', { value: undefined }));
+
+  await page.click('#copyListBtn');
+  await expect(page.locator('#copyListBtn')).toHaveText('Copied!');
+
+  // Paste it somewhere to prove the text really was copied.
+  await page.click('[data-testid="browseTab"]');
+  await page.locator('#searchInput').focus();
+  await page.keyboard.press('ControlOrMeta+V');
+  await expect(page.locator('#searchInput')).toHaveValue(/parmesan/i);
+});
+
+test('asparagus, tinned tomatoes and steak land in the right aisles', async ({ page }) => {
+  await addRecipeToDay(page, 'Salmon & Asparagus Sheet Pan', 'mon');
+  await addRecipeToDay(page, 'Simple Chilli Con Carne', 'tue');
+  await addRecipeToDay(page, 'Steak & Rocket Salad with Balsamic', 'wed');
+  await page.click('[data-testid="planTab"]');
+  const aisle = (name: string) => page.locator('.shopping-group', { has: page.getByRole('heading', { name, exact: true }) });
+  await expect(aisle('Produce')).toContainText('asparagus');
+  await expect(aisle('Pantry')).toContainText('chopped tomatoes');
+  await expect(aisle('Meat & Fish')).toContainText('steaks');
+});
+
 test('pantry seasonings land in Pantry, not Produce, despite containing a produce word', async ({ page }) => {
   // "chilli flakes" and "salt and pepper" both contain a Produce keyword
   // ("chilli", "pepper") as a substring, but as dried/jarred seasonings they

@@ -83,6 +83,9 @@ export function AllergenButtons({ filters, setFilters, id }: { filters: Filters;
           </Button>
         );
       })}
+      {filters.allergens.length > 0 && (
+        <p className="allergen-note">This is a guide based on ingredient names. Always check the labels.</p>
+      )}
     </div>
   );
 }

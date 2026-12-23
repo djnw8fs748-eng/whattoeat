@@ -11,12 +11,12 @@ const AISLE_KEYWORDS: [string, string[]][] = [
     'lettuce', 'cucumber', 'avocado', 'lime', 'lemon', 'ginger', 'chilli', 'chili',
     'coriander', 'parsley', 'basil', 'courgette', 'broccoli', 'cauliflower', 'apple',
     'banana', 'celery', 'kale', 'spring onion', 'leek', 'aubergine', 'sweet potato',
-    'apricot', 'mango', 'butternut']],
+    'apricot', 'mango', 'butternut', 'asparagus']],
   ['Meat & Fish', ['chicken', 'beef', 'pork', 'lamb', 'turkey', 'bacon', 'sausage',
-    'mince', 'salmon', 'tuna', 'cod', 'shrimp', 'prawn', 'fish', 'haddock', 'chorizo']],
+    'mince', 'salmon', 'tuna', 'cod', 'shrimp', 'prawn', 'fish', 'haddock', 'chorizo', 'steak', 'ham']],
   ['Dairy & Eggs', ['milk', 'cream', 'butter', 'cheese', 'parmesan', 'mozzarella',
     'cheddar', 'feta', 'halloumi', 'yogurt', 'yoghurt', 'egg']],
-  ['Bakery', ['bread', 'tortilla', 'wrap', 'pitta', 'pita', 'naan', 'bun']],
+  ['Bakery', ['bread', 'tortilla', 'wrap', 'pitta', 'pita', 'naan', 'burger bun', 'buns', 'bagel']],
   ['Frozen', ['frozen']],
   // No 'tin': it matched inside words like "eating".
   ['Pantry', ['rice', 'pasta', 'spaghetti', 'gnocchi', 'lasagne', 'noodle', 'flour', 'sugar',
@@ -33,6 +33,7 @@ const PANTRY_OVERRIDES = [
   'salt and pepper', 'salt and black pepper', 'chilli flakes', 'chilli powder',
   'chilli paste', 'chilli sauce', 'chilli oil', 'ground coriander', 'coriander seeds',
   'coconut milk', 'peanut butter', 'butter bean', 'stock', 'fish sauce',
+  'chopped tomatoes', 'passata', 'tomato pur', 'dried', 'pineapple chunks',
 ];
 
 // Matches on unit + item, because the ingredient parser often put the noun in

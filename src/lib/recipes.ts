@@ -18,25 +18,37 @@ export const ALLERGENS: { key: string; label: string }[] = [
 
 // Includes hidden sources: e.g. soy sauce and Worcestershire contain wheat,
 // Caesar dressing contains egg and anchovy, pesto contains cheese and nuts.
+// If most brands contain the allergen (e.g. sausages and wheat), list it: hiding
+// a safe recipe is better than showing an unsafe one.
 const ALLERGEN_KEYWORDS: Record<string, string[]> = {
   gluten:    ['flour', 'bread', 'pasta', 'spaghetti', 'linguine', 'penne', 'fettuccine',
               'rigatoni', 'wheat', 'breadcrumb', 'noodle', 'tortilla', 'wrap', 'couscous',
               'pitta', 'pita', 'soy sauce', 'gnocchi', 'crouton', 'lasagne',
-              'worcestershire', 'oyster sauce', 'stock cube', 'udon'],
+              'worcestershire', 'oyster sauce', 'stock cube', 'udon', 'orzo', 'macaroni',
+              'tagliatelle', 'fusilli', 'bagel', 'burger bun', 'buns', 'brioche', 'bread roll',
+              'baguette', 'ciabatta', 'sourdough', 'naan', 'pastry', 'filo', 'sausage',
+              'fish finger', 'hoisin', 'gochujang', 'black bean sauce', 'teriyaki', 'barley',
+              'semolina'],
   dairy:     ['milk', 'cream', 'butter', 'cheese', 'parmesan', 'mozzarella', 'cheddar',
               'feta', 'ricotta', 'yogurt', 'yoghurt', 'crème fraîche', 'creme fraiche',
-              'halloumi', 'pesto'],
-  eggs:      ['egg', 'mayonnaise', 'caesar'],
+              'halloumi', 'pesto', 'caesar', 'ranch', 'tzatziki', 'mascarpone', 'paneer',
+              'ghee', 'gruyère', 'gruyere'],
+  eggs:      ['egg', 'mayo', 'caesar', 'ranch', 'tartare', 'aioli', 'brioche'],
   fish:      ['salmon', 'tuna', 'cod', 'haddock', 'anchov', 'sardine', 'mackerel',
-              'trout', 'bass', 'bream', 'tilapia', 'fish sauce', 'fish stock',
+              'trout', 'bass', 'bream', 'tilapia', 'fish',
               'worcestershire', 'caesar'],
-  shellfish: ['prawn', 'shrimp', 'crab', 'lobster', 'scallop', 'mussel', 'clam', 'oyster'],
+  shellfish: ['prawn', 'shrimp', 'crab', 'lobster', 'scallop', 'mussel', 'clam', 'oyster',
+              'thai red curry', 'thai green curry', 'thai yellow curry'],
   nuts:      ['almond', 'cashew', 'walnut', 'pecan', 'pistachio', 'hazelnut', 'peanut', 'pine nut',
               'pesto'],
-  soy:       ['soy sauce', 'soy', 'tofu', 'edamame', 'tempeh', 'miso'],
-  sesame:    ['sesame', 'tahini'],
+  soy:       ['soy sauce', 'soy', 'tofu', 'edamame', 'tempeh', 'miso', 'hoisin', 'gochujang',
+              'black bean sauce', 'oyster sauce', 'teriyaki'],
+  sesame:    ['sesame', 'tahini', 'hummus', 'houmous', 'hoisin'],
   mustard:   ['mustard'],
 };
+
+// Not dairy, despite containing "milk", "cream" or "butter".
+const NOT_DAIRY = /coconut (milk|cream)|peanut butter|butter ?bean|butternut/g;
 
 export const TIME_OPTIONS = [
   { value: 20, label: 'Under 20 min' },
@@ -50,6 +62,13 @@ export const TIME_OPTIONS = [
 // skin on" — into `unit` rather than `item`.
 function ingredientText(i: Ingredient): string {
   return `${i.unit ?? ''} ${i.item}`.toLowerCase();
+}
+
+function containsAllergen(r: Recipe, allergen: string): boolean {
+  return r.ingredients.some(i => {
+    const text = allergen === 'dairy' ? ingredientText(i).replace(NOT_DAIRY, '') : ingredientText(i);
+    return ALLERGEN_KEYWORDS[allergen].some(kw => text.includes(kw));
+  });
 }
 
 function matchesSearch(r: Recipe, rawSearch: string): boolean {
@@ -73,15 +92,10 @@ function matchesSearch(r: Recipe, rawSearch: string): boolean {
 
 export function filterRecipes(recipes: Recipe[], filters: Filters, ratings: Ratings): Recipe[] {
   return recipes.filter(r => {
-    const matchesAllergens = filters.allergens.every(allergen =>
-      !(ALLERGEN_KEYWORDS[allergen] || []).some(kw =>
-        r.ingredients.some(i => ingredientText(i).includes(kw)),
-      ),
-    );
     return matchesSearch(r, filters.search)
       && (filters.category === '' || r.category === filters.category)
       && r.time <= filters.maxTime
-      && matchesAllergens
+      && !filters.allergens.some(allergen => containsAllergen(r, allergen))
       && (!filters.likedOnly || ratings[r.title] === 'up');
   });
 }
