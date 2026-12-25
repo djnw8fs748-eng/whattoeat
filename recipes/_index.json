@@ -169,5 +169,10 @@
   { "title": "Tuna Melt Toasties", "category": "Wrap", "time": 15, "file": "wrap.json" },
   { "title": "Chicken & White Bean Cassoulet", "category": "Casserole", "time": 40, "file": "casserole.json" },
   { "title": "Smoked Salmon & Scrambled Eggs on Bagels", "category": "Breakfast-for-Dinner", "time": 10, "file": "breakfast-for-dinner.json" },
-  { "title": "Steak & Rocket Salad with Balsamic", "category": "Salad", "time": 20, "file": "salad.json" }
+  { "title": "Steak & Rocket Salad with Balsamic", "category": "Salad", "time": 20, "file": "salad.json" },
+  { "title": "Dan Dan-Style Pork Noodles", "category": "Noodles", "time": 20, "file": "noodles.json" },
+  { "title": "Prawn, Mango & Avocado Salad", "category": "Salad", "time": 15, "file": "salad.json" },
+  { "title": "Chorizo & Potato Hash with Fried Eggs", "category": "Breakfast-for-Dinner", "time": 30, "file": "breakfast-for-dinner.json" },
+  { "title": "Spanish-Style Cod & Chickpea Stew", "category": "Casserole", "time": 30, "file": "casserole.json" },
+  { "title": "Turkey Koftas with Tzatziki & Couscous", "category": "Other", "time": 25, "file": "other.json" }
 ]

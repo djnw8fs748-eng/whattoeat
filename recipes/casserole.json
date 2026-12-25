@@ -186,5 +186,32 @@
       "Serve with crusty bread or green beans."
     ],
     "servings": 2
+  },
+  {
+    "title": "Spanish-Style Cod & Chickpea Stew",
+    "category": "Casserole",
+    "time": 30,
+    "teaser": "Flaky cod gently poached in a smoky tomato, pepper, and chickpea stew.",
+    "ingredients": [
+      { "qty": 2, "unit": null, "item": "cod fillets, skinless" },
+      { "qty": 1, "unit": "tin", "item": "(400g) chickpeas, drained" },
+      { "qty": 1, "unit": "tin", "item": "(400g) chopped tomatoes" },
+      { "qty": 1, "unit": null, "item": "onion, diced" },
+      { "qty": 1, "unit": null, "item": "red pepper, sliced" },
+      { "qty": 3, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 1, "unit": "tsp", "item": "smoked paprika" },
+      { "qty": 150, "unit": "ml", "item": "vegetable stock" },
+      { "qty": 2, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Handful fresh parsley, chopped" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Heat the olive oil in a wide, lidded pan over a medium heat. Cook the onion and red pepper for 8 minutes until soft.",
+      "Stir in the garlic and smoked paprika and cook for 1 minute.",
+      "Add the chickpeas, chopped tomatoes, and vegetable stock. Simmer for 10 minutes until slightly thickened, then season.",
+      "Nestle the cod into the stew, cover, and cook gently for 6-8 minutes until the fish is opaque and flakes easily.",
+      "Scatter with the parsley and serve."
+    ],
+    "servings": 2
   }
 ]

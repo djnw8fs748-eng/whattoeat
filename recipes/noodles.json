@@ -248,5 +248,32 @@
       "Serve topped with sesame seeds and spring onion."
     ],
     "servings": 2
+  },
+  {
+    "title": "Dan Dan-Style Pork Noodles",
+    "category": "Noodles",
+    "time": 20,
+    "teaser": "Crispy pork mince over noodles in a creamy, spicy tahini sauce, ready in 20 minutes.",
+    "ingredients": [
+      { "qty": 250, "unit": "g", "item": "pork mince" },
+      { "qty": 200, "unit": "g", "item": "dried egg noodles" },
+      { "qty": 2, "unit": "heads", "item": "pak choi, quartered" },
+      { "qty": 3, "unit": "tbsp", "item": "tahini" },
+      { "qty": 3, "unit": "tbsp", "item": "soy sauce" },
+      { "qty": 1, "unit": "tbsp", "item": "rice vinegar" },
+      { "qty": 1, "unit": "tbsp", "item": "chilli oil" },
+      { "qty": 1, "unit": "tsp", "item": "sugar" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 1, "unit": "tbsp", "item": "vegetable oil" },
+      { "qty": 2, "unit": null, "item": "spring onions, sliced" }
+    ],
+    "steps": [
+      "Heat the vegetable oil in a frying pan over a high heat. Fry the pork mince for 6-8 minutes, breaking it up, until browned, crisp, and cooked through.",
+      "Add the garlic and 1 tbsp of the soy sauce to the pork and cook for 1 minute.",
+      "Cook the noodles according to the packet instructions, adding the pak choi for the last 2 minutes. Save a mugful of the cooking water, then drain.",
+      "Whisk the tahini, rice vinegar, chilli oil, sugar, and remaining soy sauce with 4-5 tbsp of the hot cooking water until smooth and pourable.",
+      "Divide the sauce between two bowls, add the noodles and pak choi, and toss to coat. Top with the pork and spring onions."
+    ],
+    "servings": 2
   }
 ]

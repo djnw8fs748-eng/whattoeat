@@ -226,5 +226,32 @@
       "Slice the steak thinly, lay over the salad and top with the parmesan."
     ],
     "servings": 2
+  },
+  {
+    "title": "Prawn, Mango & Avocado Salad",
+    "category": "Salad",
+    "time": 15,
+    "teaser": "Juicy prawns with sweet mango, creamy avocado, and a zingy lime and chilli dressing.",
+    "ingredients": [
+      { "qty": 200, "unit": "g", "item": "raw king prawns, peeled" },
+      { "qty": 1, "unit": null, "item": "mango, peeled and diced" },
+      { "qty": 1, "unit": null, "item": "avocado, sliced" },
+      { "qty": 100, "unit": "g", "item": "mixed salad leaves" },
+      { "qty": 0.5, "unit": null, "item": "cucumber, sliced" },
+      { "qty": 0.5, "unit": null, "item": "red onion, thinly sliced" },
+      { "qty": 1, "unit": null, "item": "lime, juiced" },
+      { "qty": 1, "unit": null, "item": "red chilli, finely chopped" },
+      { "qty": 1, "unit": "tsp", "item": "honey" },
+      { "qty": 3, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Handful fresh coriander, chopped" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Whisk the lime juice, chilli, honey, and 2 tbsp of the olive oil together with a pinch of salt and pepper.",
+      "Heat the remaining olive oil in a frying pan over a high heat. Season the prawns and fry for 1-2 minutes per side until pink and cooked through.",
+      "Toss the salad leaves, cucumber, red onion, and mango with half of the dressing and divide between two plates.",
+      "Top with the avocado and warm prawns, spoon over the remaining dressing, and scatter with coriander."
+    ],
+    "servings": 2
   }
 ]

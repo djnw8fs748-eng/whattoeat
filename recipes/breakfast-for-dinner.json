@@ -301,5 +301,30 @@
       "Pile the eggs onto the bagels, drape over the smoked salmon and scatter with chives and black pepper."
     ],
     "servings": 2
+  },
+  {
+    "title": "Chorizo & Potato Hash with Fried Eggs",
+    "category": "Breakfast-for-Dinner",
+    "time": 30,
+    "teaser": "Crispy potatoes and smoky chorizo cooked in one pan and topped with runny fried eggs.",
+    "ingredients": [
+      { "qty": 400, "unit": "g", "item": "potatoes, cut into 1.5cm cubes" },
+      { "qty": 120, "unit": "g", "item": "chorizo, diced" },
+      { "qty": 1, "unit": null, "item": "red onion, sliced" },
+      { "qty": 1, "unit": null, "item": "red pepper, diced" },
+      { "qty": 2, "unit": "handfuls", "item": "spinach" },
+      { "qty": 0.5, "unit": "tsp", "item": "smoked paprika" },
+      { "qty": 2, "unit": null, "item": "eggs" },
+      { "qty": 2, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Boil the potatoes in salted water for 6-7 minutes until just tender. Drain well and leave to steam dry for a minute.",
+      "Heat half of the olive oil in a large frying pan over a medium-high heat. Fry the potatoes for 8 minutes, turning occasionally, until golden.",
+      "Add the chorizo, red onion, red pepper, and smoked paprika and cook for 6-7 minutes until the chorizo is crisp and the vegetables are soft.",
+      "Stir in the spinach until wilted, then season to taste.",
+      "Meanwhile, fry the eggs in the remaining olive oil in a separate pan until the whites are set. Serve the hash topped with the eggs."
+    ],
+    "servings": 2
   }
 ]

@@ -94,5 +94,33 @@
       "Squeeze the remaining lemon over the schnitzels and serve with the slaw."
     ],
     "servings": 2
+  },
+  {
+    "title": "Turkey Koftas with Tzatziki & Couscous",
+    "category": "Other",
+    "time": 25,
+    "teaser": "Lightly spiced turkey koftas with cool cucumber tzatziki and fluffy lemon couscous.",
+    "ingredients": [
+      { "qty": 300, "unit": "g", "item": "turkey mince" },
+      { "qty": 1, "unit": "tsp", "item": "ground cumin" },
+      { "qty": 1, "unit": "tsp", "item": "ground coriander" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 150, "unit": "g", "item": "couscous" },
+      { "qty": 200, "unit": "ml", "item": "hot vegetable stock" },
+      { "qty": 0.5, "unit": null, "item": "cucumber, grated" },
+      { "qty": 150, "unit": "g", "item": "Greek yoghurt" },
+      { "qty": 1, "unit": null, "item": "lemon, zested and juiced" },
+      { "qty": null, "unit": null, "item": "Handful fresh mint, chopped" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Mix the turkey mince with the cumin, ground coriander, half of the garlic, and some salt and pepper. Shape into 6 small sausage-shaped koftas.",
+      "Heat the olive oil in a frying pan over a medium heat. Fry the koftas for 10-12 minutes, turning, until golden and cooked through.",
+      "Meanwhile, put the couscous in a bowl, pour over the hot stock, cover, and leave for 5 minutes. Fluff with a fork and stir in the lemon zest and half of the lemon juice.",
+      "Squeeze the excess water out of the cucumber, then mix it with the yoghurt, mint, and the remaining garlic and lemon juice. Season to taste.",
+      "Serve the koftas on the couscous with the tzatziki spooned over."
+    ],
+    "servings": 2
   }
 ]
