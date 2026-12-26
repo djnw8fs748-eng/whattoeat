@@ -37,6 +37,11 @@ export const EMPTY_PLAN: Plan = {
   mon: null, tue: null, wed: null, thu: null, fri: null, sat: null, sun: null,
 };
 
+export const WEEKS = ['this', 'next'] as const;
+export type Week = (typeof WEEKS)[number];
+
+export const WEEK_LABELS: Record<Week, string> = { this: 'This week', next: 'Next week' };
+
 export type Rating = 'up' | 'down';
 export type Ratings = Record<string, Rating>;
 

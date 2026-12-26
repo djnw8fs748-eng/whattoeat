@@ -8,14 +8,17 @@ import CalendarIcon from '@atlaskit/icon/core/calendar';
 import CrossIcon from '@atlaskit/icon/core/cross';
 import Select from '@atlaskit/select';
 import { api } from '../lib/api';
-import { DAY_KEYS, DAY_LABELS, type DayKey, type HistoryWeek, type Plan, type Recipe } from '../types';
+import { DAY_KEYS, DAY_LABELS, type DayKey, type HistoryWeek, type Plan, type Recipe, type Week } from '../types';
 import { ConfirmModal, TemplateNameModal, type ConfirmRequest } from './Modals';
 import ShoppingList from './ShoppingList';
+import WeekToggle from './WeekToggle';
 
 interface Option { label: string; value: string }
 
 interface Props {
   plan: Plan;
+  week: Week;
+  onChangeWeek: (week: Week) => void;
   recipes: Recipe[];
   templateNames: string[];
   onRemoveDay: (day: DayKey) => void;
@@ -52,6 +55,7 @@ export default function PlanView(props: Props) {
         <Heading size="large" as="h1">Meal plan</Heading>
       </div>
       <p className="view-subtitle">Plan your week, then build a shopping list from it.</p>
+      <WeekToggle week={props.week} onChange={props.onChangeWeek} />
 
       <div className="plan-grid" id="planGrid">
         {DAY_KEYS.map(d => {
@@ -106,7 +110,7 @@ export default function PlanView(props: Props) {
           isDisabled={!templateChoice}
           onClick={() => templateChoice && setConfirm({
             title: `Load "${templateChoice}"?`,
-            body: "This will overwrite the current week's plan.",
+            body: `This will overwrite ${props.week} week's plan.`,
             confirmLabel: 'Load template',
             onConfirm: () => props.onLoadTemplate(templateChoice),
           })}
@@ -119,7 +123,7 @@ export default function PlanView(props: Props) {
           isDisabled={!templateChoice}
           onClick={() => templateChoice && setConfirm({
             title: `Delete "${templateChoice}"?`,
-            body: 'This removes the saved template. Your current week is not affected.',
+            body: 'This removes the saved template. Your weekly plans are not affected.',
             confirmLabel: 'Delete template',
             appearance: 'danger',
             onConfirm: () => {
@@ -130,7 +134,7 @@ export default function PlanView(props: Props) {
         >
           Delete
         </Button>
-        <HistoryControls onCopy={props.onCopyHistoryWeek} askToConfirm={setConfirm} />
+        <HistoryControls week={props.week} onCopy={props.onCopyHistoryWeek} askToConfirm={setConfirm} />
       </div>
 
       {hasPlan && <ShoppingList plan={plan} recipes={props.recipes} />}
@@ -141,8 +145,9 @@ export default function PlanView(props: Props) {
   );
 }
 
-/* "History": pick a past week, see what was planned, copy it into this week. */
-function HistoryControls({ onCopy, askToConfirm }: {
+/* "History": pick a past week, see what was planned, copy it into the chosen week. */
+function HistoryControls({ week, onCopy, askToConfirm }: {
+  week: Week;
   onCopy: (weekKey: string) => Promise<boolean>;
   askToConfirm: (request: ConfirmRequest) => void;
 }) {
@@ -202,12 +207,12 @@ function HistoryControls({ onCopy, askToConfirm }: {
               isDisabled={!selected}
               onClick={() => selected && askToConfirm({
                 title: 'Copy this week?',
-                body: 'This will overwrite the current plan with the selected week.',
-                confirmLabel: 'Copy to current week',
+                body: `This will overwrite ${week} week's plan with the selected week.`,
+                confirmLabel: `Copy to ${week} week`,
                 onConfirm: () => { onCopy(selected).then(ok => { if (ok) setOpen(false); }); },
               })}
             >
-              Copy to current week
+              Copy to {week} week
             </Button>
           </div>
         </div>
