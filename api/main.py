@@ -4,7 +4,7 @@ import tempfile
 import threading
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from typing import Optional
+from typing import Literal, Optional
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, field_validator
@@ -22,6 +22,13 @@ def current_week_key(today: Optional[date] = None) -> str:
     today = today or date.today()
     monday = today - timedelta(days=today.weekday())
     return monday.isoformat()
+
+
+Week = Literal["this", "next"]
+
+
+def week_key_for(week: Week) -> str:
+    return current_week_key(date.today() + timedelta(days=7 if week == "next" else 0))
 
 
 def _read_store() -> dict:
@@ -64,6 +71,12 @@ def get_plan():
         return _get_week(store, current_week_key())
 
 
+@app.get("/api/plan/next")
+def get_next_plan():
+    with _lock:
+        return _get_week(_read_store(), week_key_for("next"))
+
+
 class DayUpdate(BaseModel):
     recipe: Optional[str] = None
     servings: Optional[int] = None
@@ -77,7 +90,8 @@ class DayUpdate(BaseModel):
 
 
 @app.patch("/api/plan/{day}")
-def patch_day(day: str, body: DayUpdate):
+@app.patch("/api/plan/{week}/{day}")
+def patch_day(day: str, body: DayUpdate, week: Week = "this"):
     if day not in VALID_DAYS:
         raise HTTPException(
             status_code=400,
@@ -91,12 +105,12 @@ def patch_day(day: str, body: DayUpdate):
 
     with _lock:
         store = _read_store()
-        week_key = current_week_key()
-        week = _get_week(store, week_key)
-        week[day] = None if body.recipe is None else {"recipe": body.recipe, "servings": body.servings}
-        store["weeks"][week_key] = week
+        week_key = week_key_for(week)
+        plan = _get_week(store, week_key)
+        plan[day] = None if body.recipe is None else {"recipe": body.recipe, "servings": body.servings}
+        store["weeks"][week_key] = plan
         _write_store(store)
-        return week
+        return plan
 
 
 @app.get("/api/plan/history")
@@ -124,14 +138,16 @@ def get_history_week(week_key: str):
 
 
 @app.post("/api/plan/history/{week_key}/copy")
-def copy_history_week(week_key: str):
+@app.post("/api/plan/history/{week_key}/copy/{week}")
+def copy_history_week(week_key: str, week: Week = "this"):
     with _lock:
         store = _read_store()
         if week_key not in store["weeks"]:
             raise HTTPException(status_code=404, detail=f"No plan found for week '{week_key}'")
-        store["weeks"][current_week_key()] = dict(store["weeks"][week_key])
+        target = week_key_for(week)
+        store["weeks"][target] = dict(store["weeks"][week_key])
         _write_store(store)
-        return store["weeks"][current_week_key()]
+        return store["weeks"][target]
 
 
 class DayPlanEntry(BaseModel):
@@ -193,14 +209,16 @@ def save_template(body: TemplateCreate):
 
 
 @app.post("/api/templates/{name}/apply")
-def apply_template(name: str):
+@app.post("/api/templates/{name}/apply/{week}")
+def apply_template(name: str, week: Week = "this"):
     with _lock:
         store = _read_store()
         if name not in store["templates"]:
             raise HTTPException(status_code=404, detail=f"No template named '{name}'")
-        store["weeks"][current_week_key()] = dict(store["templates"][name])
+        target = week_key_for(week)
+        store["weeks"][target] = dict(store["templates"][name])
         _write_store(store)
-        return store["weeks"][current_week_key()]
+        return store["weeks"][target]
 
 
 @app.delete("/api/templates/{name}")

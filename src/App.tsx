@@ -21,8 +21,8 @@ import { api } from './lib/api';
 import { filterRecipes, getCategories, getRecentTitles } from './lib/recipes';
 import { applyColorMode, type ColorMode } from './theme';
 import {
-  DAY_KEYS, EMPTY_PLAN, NO_FILTERS,
-  type DayKey, type Filters, type Plan, type Rating, type Ratings, type Recipe,
+  DAY_KEYS, EMPTY_PLAN, NO_FILTERS, WEEKS,
+  type DayKey, type Filters, type Plan, type Rating, type Ratings, type Recipe, type Week,
 } from './types';
 
 // Keep the plan and ratings in sync with other devices/tabs.
@@ -37,7 +37,9 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
   const [addOrder, setAddOrder] = useState<string[]>([]);
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const [ratings, setRatings] = useState<Ratings>({});
-  const [plan, setPlan] = useState<Plan>(EMPTY_PLAN);
+  const [week, setWeek] = useState<Week>('this');
+  const [plans, setPlans] = useState<Record<Week, Plan>>({ this: EMPTY_PLAN, next: EMPTY_PLAN });
+  const plan = plans[week];
   const [templateNames, setTemplateNames] = useState<string[]>([]);
   const [view, setView] = useState<View>('browse');
   const [panelTitle, setPanelTitle] = useState<string | null>(null);
@@ -51,6 +53,9 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
     setErrors(prev => [{ id: Date.now(), message }, ...prev]);
   }, []);
 
+  // Filed under the week it was asked for, so a slow reply can't land on the other week.
+  const savePlan = (w: Week) => (data: Plan) => setPlans(prev => ({ ...prev, [w]: data }));
+
   const refreshTemplateNames = useCallback(() => {
     api.getTemplateNames().then(setTemplateNames).catch(() => {});
   }, []);
@@ -62,7 +67,12 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
     // If a refresh returns exactly what we already have, keep the old object so
     // React skips redrawing (ticked shopping-list items and focus stay put).
     const keepIfSame = <T,>(next: T) => (prev: T) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next);
-    const fetchPlan = () => api.getPlan().then(data => setPlan(keepIfSame(data))).catch(() => {});
+    const fetchPlan = () => WEEKS.forEach(w => {
+      api.getPlan(w).then(data => setPlans(prev => {
+        const next = keepIfSame(data)(prev[w]);
+        return next === prev[w] ? prev : { ...prev, [w]: next };
+      })).catch(() => {});
+    });
     const fetchRatings = () => api.getRatings().then(data => setRatings(keepIfSame(data))).catch(() => {});
 
     api.getRecipes()
@@ -129,14 +139,14 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
 
   const pickDay = (title: string, day: DayKey, servings: number) => {
     setDayPickerFor(null);
-    api.setDay(day, title, servings)
-      .then(setPlan)
+    api.setDay(week, day, title, servings)
+      .then(savePlan(week))
       .catch(err => showError(`Could not save plan — is the API running? (${err.message})`));
   };
 
   const removeDay = (day: DayKey) => {
-    api.setDay(day, null)
-      .then(setPlan)
+    api.setDay(week, day, null)
+      .then(savePlan(week))
       .catch(err => showError(`Could not update plan — is the API running? (${err.message})`));
   };
 
@@ -153,14 +163,14 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
   };
 
   const loadTemplate = (name: string) => {
-    api.applyTemplate(name)
-      .then(setPlan)
+    api.applyTemplate(week, name)
+      .then(savePlan(week))
       .catch(err => showError(`Could not load template — is the API running? (${err.message})`));
   };
 
   const copyHistoryWeek = (weekKey: string) =>
-    api.copyHistoryWeek(weekKey)
-      .then(data => { setPlan(data); return true; })
+    api.copyHistoryWeek(week, weekKey)
+      .then(data => { savePlan(week)(data); return true; })
       .catch(err => { showError(`Could not copy week — is the API running? (${err.message})`); return false; });
 
   /* ---------- Page ---------- */
@@ -226,6 +236,8 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
                         isPlanned={plannedTitles.has(r.title)}
                         isFlashing={flashTitle === r.title}
                         plan={plan}
+                        week={week}
+                        onChangeWeek={setWeek}
                         isDayPickerOpen={dayPickerFor === r.title}
                         onOpen={() => openRecipe(r.title)}
                         onToggleDayPicker={() => setDayPickerFor(cur => (cur === r.title ? null : r.title))}
@@ -242,6 +254,8 @@ export default function App({ initialColorMode }: { initialColorMode: ColorMode 
               <div id="planView" style={{ width: '100%' }}>
                 <PlanView
                   plan={plan}
+                  week={week}
+                  onChangeWeek={setWeek}
                   recipes={recipes}
                   templateNames={templateNames}
                   onRemoveDay={removeDay}

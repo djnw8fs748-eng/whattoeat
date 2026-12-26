@@ -114,6 +114,6 @@ This split is also what makes a scheduled/automated update job practical: an age
 
 ## Planning features
 
-- **7-day (Mon–Sun) planning.** The Plan tab lets you assign a recipe to any day of the week, not just weekdays — plans are stored per calendar week (keyed by the Monday date) via a small FastAPI backend (`api/main.py`) backed by `/data/store.json`.
+- **7-day (Mon–Sun) planning.** The Plan tab lets you assign a recipe to any day of the week, not just weekdays — plans are stored per calendar week (keyed by the Monday date) via a small FastAPI backend (`api/main.py`) backed by `/data/store.json`. A **This week / Next week** switch on the Plan tab and in the day picker lets you plan (and shop for) the week ahead; next week's plan becomes this week's on Monday by itself.
 - **Servings scaler.** Each planned day carries its own `servings` count; the recipe panel and the shopping list scale ingredient quantities up or down from the recipe's base `servings` to match.
-- **Named templates and week history.** You can save the current week's plan as a reusable named template and reload it later (**Save as template** / **Load template**), and you can browse past weeks and copy any of them into the current week (**History**). Both live in the same `store.json`, alongside the current/past weekly plans.
+- **Named templates and week history.** You can save the current week's plan as a reusable named template and reload it later (**Save as template** / **Load template**), and you can browse past weeks and copy any of them into this week or next week (**History**). Both live in the same `store.json`, alongside the current/past weekly plans.

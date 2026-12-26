@@ -9,7 +9,7 @@ import ThumbsDownIcon from '@atlaskit/icon/core/thumbs-down';
 import ThumbsUpIcon from '@atlaskit/icon/core/thumbs-up';
 import Lozenge from '@atlaskit/lozenge';
 import Popup from '@atlaskit/popup';
-import type { DayKey, Plan, Rating, Recipe } from '../types';
+import type { DayKey, Plan, Rating, Recipe, Week } from '../types';
 import CategoryTag, { type CategoryColor } from './CategoryTag';
 import DayPicker from './DayPicker';
 
@@ -21,6 +21,8 @@ interface Props {
   isPlanned: boolean;
   isFlashing: boolean;
   plan: Plan;
+  week: Week;
+  onChangeWeek: (week: Week) => void;
   isDayPickerOpen: boolean;
   onOpen: () => void;
   onToggleDayPicker: () => void;
@@ -78,7 +80,7 @@ export default function RecipeCard(props: Props) {
           // Popup content is rendered elsewhere in the page, but React still
           // bubbles its clicks up to this card — stop them opening the recipe.
           <div onClick={e => e.stopPropagation()}>
-            <DayPicker recipe={r} plan={props.plan} onPick={props.onPickDay} onCancel={props.onCloseDayPicker} />
+            <DayPicker recipe={r} plan={props.plan} week={props.week} onChangeWeek={props.onChangeWeek} onPick={props.onPickDay} onCancel={props.onCloseDayPicker} />
           </div>
         )}
         trigger={triggerProps => (

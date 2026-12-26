@@ -16,6 +16,7 @@ export async function setupMockApi(
   initialRatings: Ratings = {}
 ): Promise<void> {
   const plan: Plan = { ...EMPTY_PLAN, ...initialPlan };
+  const nextPlan: Plan = { ...EMPTY_PLAN };
   const history: Record<string, Plan> = { ...historyWeeks };
   const ratings: Ratings = { ...initialRatings };
 
@@ -53,16 +54,19 @@ export async function setupMockApi(
 
     if (segments.length === 2 && route.request().method() === 'GET') {
       await route.fulfill({ json: { ...plan } });
-    } else if (segments.length === 3 && route.request().method() === 'PATCH') {
-      const dayStr = segments[2];
+    } else if (segments.length === 3 && segments[2] === 'next' && route.request().method() === 'GET') {
+      await route.fulfill({ json: { ...nextPlan } });
+    } else if ((segments.length === 3 || (segments.length === 4 && segments[2] === 'next')) && route.request().method() === 'PATCH') {
+      const target = segments.length === 4 ? nextPlan : plan;
+      const dayStr = segments[segments.length - 1];
       if (!VALID_DAYS.includes(dayStr as Day)) {
         await route.continue();
         return;
       }
       const day = dayStr as Day;
       const body = JSON.parse(route.request().postData() ?? '{}') as { recipe: string | null; servings?: number };
-      plan[day] = body.recipe === null ? null : { recipe: body.recipe, servings: body.servings ?? 1 };
-      await route.fulfill({ json: { ...plan } });
+      target[day] = body.recipe === null ? null : { recipe: body.recipe, servings: body.servings ?? 1 };
+      await route.fulfill({ json: { ...target } });
     } else {
       await route.continue();
     }
@@ -119,14 +123,15 @@ export async function setupMockApi(
         return;
       }
       await route.fulfill({ json: history[weekKey] });
-    } else if (segments.length === 5 && segments[4] === 'copy' && method === 'POST') {
+    } else if ((segments.length === 5 || segments[5] === 'next') && segments[4] === 'copy' && method === 'POST') {
       const weekKey = segments[3];
       if (!(weekKey in history)) {
         await route.fulfill({ status: 404, json: { detail: 'not found' } });
         return;
       }
-      Object.assign(plan, history[weekKey]);
-      await route.fulfill({ json: { ...plan } });
+      const target = segments[5] === 'next' ? nextPlan : plan;
+      Object.assign(target, history[weekKey]);
+      await route.fulfill({ json: { ...target } });
     } else {
       await route.continue();
     }
