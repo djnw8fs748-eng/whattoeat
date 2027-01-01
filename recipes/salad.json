@@ -253,5 +253,30 @@
       "Top with the avocado and warm prawns, spoon over the remaining dressing, and scatter with coriander."
     ],
     "servings": 2
+  },
+  {
+    "title": "Smoked Mackerel, Beetroot & Lentil Salad",
+    "category": "Salad",
+    "time": 10,
+    "teaser": "A no-cook salad of smoky mackerel, sweet beetroot, and lentils with a creamy horseradish dressing.",
+    "ingredients": [
+      { "qty": 200, "unit": "g", "item": "smoked mackerel fillets, skinned and flaked" },
+      { "qty": 250, "unit": "g", "item": "ready-to-eat puy lentils" },
+      { "qty": 200, "unit": "g", "item": "cooked beetroot, cut into wedges" },
+      { "qty": 80, "unit": "g", "item": "watercress" },
+      { "qty": 4, "unit": "tbsp", "item": "Greek yoghurt" },
+      { "qty": 1, "unit": "tbsp", "item": "creamed horseradish" },
+      { "qty": 1, "unit": null, "item": "lemon, juiced" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Handful fresh dill, chopped" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Mix the yoghurt and horseradish with half of the lemon juice, then season to taste.",
+      "Loosen the lentils with a fork and toss with the olive oil, dill, and remaining lemon juice.",
+      "Divide the watercress between two plates and top with the lentils, beetroot, and mackerel.",
+      "Drizzle over the horseradish dressing and serve."
+    ],
+    "servings": 2
   }
 ]

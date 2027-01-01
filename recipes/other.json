@@ -122,5 +122,29 @@
       "Serve the koftas on the couscous with the tzatziki spooned over."
     ],
     "servings": 2
+  },
+  {
+    "title": "Pepperoni Naan Pizzas",
+    "category": "Other",
+    "time": 15,
+    "teaser": "Crisp, cheesy pizzas on a naan base, quicker than ordering a takeaway.",
+    "ingredients": [
+      { "qty": 2, "unit": null, "item": "plain naan breads" },
+      { "qty": 4, "unit": "tbsp", "item": "tomato purée" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": 1, "unit": "tsp", "item": "dried oregano" },
+      { "qty": 125, "unit": "g", "item": "mozzarella, torn" },
+      { "qty": 50, "unit": "g", "item": "pepperoni slices" },
+      { "qty": 0.5, "unit": null, "item": "red onion, thinly sliced" },
+      { "qty": null, "unit": null, "item": "Handful rocket, to serve" }
+    ],
+    "steps": [
+      "Preheat the oven to 220°C (200°C fan) and put a large baking tray in to heat up.",
+      "Mix the tomato purée with the olive oil, oregano, and 2 tbsp water, then spread over the naan breads.",
+      "Top with the mozzarella, pepperoni, and red onion.",
+      "Slide onto the hot tray and bake for 8-10 minutes until the cheese is bubbling and the edges are crisp.",
+      "Scatter with the rocket, slice, and serve."
+    ],
+    "servings": 2
   }
 ]

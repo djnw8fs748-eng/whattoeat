@@ -213,5 +213,34 @@
       "Scatter with the parsley and serve."
     ],
     "servings": 2
+  },
+  {
+    "title": "Quick Pork & Pepper Goulash",
+    "category": "Casserole",
+    "time": 35,
+    "teaser": "Tender pork and potatoes in a rich paprika sauce, finished with soured cream.",
+    "ingredients": [
+      { "qty": 300, "unit": "g", "item": "pork tenderloin, cut into 2cm chunks" },
+      { "qty": 300, "unit": "g", "item": "potatoes, peeled and cut into 1.5cm cubes" },
+      { "qty": 1, "unit": null, "item": "onion, sliced" },
+      { "qty": 1, "unit": null, "item": "red pepper, sliced" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 1, "unit": "tbsp", "item": "sweet paprika" },
+      { "qty": 1, "unit": "tsp", "item": "caraway seeds" },
+      { "qty": 1, "unit": "tin", "item": "(400g) chopped tomatoes" },
+      { "qty": 200, "unit": "ml", "item": "chicken stock" },
+      { "qty": 4, "unit": "tbsp", "item": "soured cream" },
+      { "qty": 2, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Salt and pepper" }
+    ],
+    "steps": [
+      "Heat half of the olive oil in a large, lidded pan over a high heat. Season the pork, brown it for 3-4 minutes, then set aside on a plate.",
+      "Lower the heat to medium, add the remaining oil, and cook the onion and red pepper for 5 minutes until starting to soften.",
+      "Stir in the garlic, paprika, and caraway seeds and cook for 1 minute.",
+      "Add the potatoes, chopped tomatoes, and chicken stock. Cover and simmer for 15 minutes until the potatoes are tender.",
+      "Return the pork and any juices to the pan and simmer, uncovered, for 5 minutes until the pork is cooked through.",
+      "Season to taste and serve topped with the soured cream."
+    ],
+    "servings": 2
   }
 ]

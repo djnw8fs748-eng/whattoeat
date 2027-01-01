@@ -275,5 +275,31 @@
       "Divide the sauce between two bowls, add the noodles and pak choi, and toss to coat. Top with the pork and spring onions."
     ],
     "servings": 2
+  },
+  {
+    "title": "Gochujang Turkey Noodles",
+    "category": "Noodles",
+    "time": 20,
+    "teaser": "Sweet, spicy Korean-style turkey mince tossed through noodles with green beans.",
+    "ingredients": [
+      { "qty": 250, "unit": "g", "item": "turkey mince" },
+      { "qty": 200, "unit": "g", "item": "dried egg noodles" },
+      { "qty": 150, "unit": "g", "item": "green beans, trimmed and halved" },
+      { "qty": 2, "unit": "tbsp", "item": "gochujang" },
+      { "qty": 2, "unit": "tbsp", "item": "soy sauce" },
+      { "qty": 1, "unit": "tbsp", "item": "honey" },
+      { "qty": 1, "unit": "tbsp", "item": "rice vinegar" },
+      { "qty": 2, "unit": "cloves", "item": "garlic, minced" },
+      { "qty": 1, "unit": "tbsp", "item": "vegetable oil" },
+      { "qty": 2, "unit": null, "item": "spring onions, sliced" }
+    ],
+    "steps": [
+      "Mix the gochujang, soy sauce, honey, and rice vinegar in a small bowl.",
+      "Heat the vegetable oil in a large frying pan or wok over a high heat. Fry the turkey mince for 6-8 minutes, breaking it up, until browned and cooked through.",
+      "Meanwhile, cook the noodles according to the packet instructions, adding the green beans for the last 4 minutes. Save a mugful of the cooking water, then drain.",
+      "Add the garlic to the turkey and cook for 1 minute, then stir in the sauce and 4 tbsp of the cooking water and let it bubble for 1 minute.",
+      "Toss the noodles and green beans through the turkey until coated, then serve topped with the spring onions."
+    ],
+    "servings": 2
   }
 ]

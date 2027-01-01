@@ -217,5 +217,31 @@
       "Bake for 15 minutes until the cheese is bubbling and golden."
     ],
     "servings": 2
+  },
+  {
+    "title": "Smoked Haddock & Broccoli Crumble",
+    "category": "Bake",
+    "time": 35,
+    "teaser": "Flaky smoked haddock and broccoli in a creamy sauce under a crunchy cheddar crumb.",
+    "ingredients": [
+      { "qty": 300, "unit": "g", "item": "smoked haddock fillets, skinless, cut into chunks" },
+      { "qty": 200, "unit": "g", "item": "broccoli, cut into small florets" },
+      { "qty": 200, "unit": "g", "item": "crème fraîche" },
+      { "qty": 100, "unit": "g", "item": "frozen peas" },
+      { "qty": 1, "unit": "tsp", "item": "Dijon mustard" },
+      { "qty": 1, "unit": null, "item": "lemon, zested" },
+      { "qty": 60, "unit": "g", "item": "breadcrumbs" },
+      { "qty": 50, "unit": "g", "item": "cheddar, grated" },
+      { "qty": 1, "unit": "tbsp", "item": "olive oil" },
+      { "qty": null, "unit": null, "item": "Black pepper" }
+    ],
+    "steps": [
+      "Preheat the oven to 200°C (180°C fan).",
+      "Boil the broccoli for 2 minutes, adding the peas for the last 30 seconds, then drain well.",
+      "Mix the crème fraîche, mustard, and lemon zest in a baking dish with plenty of black pepper. Gently stir in the haddock, broccoli, and peas.",
+      "Toss the breadcrumbs with the cheddar and olive oil and scatter over the top.",
+      "Bake for 20-25 minutes until the crumb is golden, the sauce is bubbling, and the fish flakes easily."
+    ],
+    "servings": 2
   }
 ]
